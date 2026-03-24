@@ -9,12 +9,31 @@ nav{
     align-items: center;
     padding-top: 10px;
     padding-bottom: 10px;
-    
+    position: sticky;
+    top: 0;
+    transition: 0.3s;
+}
+nav:hover{
+    background-color: white;
+}
+#formSearch{
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#formSearch>button{
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+    margin-left: 2px;
 }
 input{
-    width: 30%;
+    width: 80%;
     height: 30px;
     border-radius: 30px;
+}
+#imgSearch{
+    width: 30px;
 }
 header{
     display: flex;
@@ -22,6 +41,7 @@ header{
     justify-content: center;
     height: 100vh;
     background-image: url(backImg.png);
+    border-bottom: solid rgb(71 102 123) 10px;
 }
 
 body{
@@ -39,7 +59,38 @@ body{
     justify-content: space-around;
     margin-top: 20px;
 }
-
+main{
+    height: 100vh;
+    margin-top: 5vh;
+    color: rgb(71 102 123);
+}
+main>h1{
+    margin-left: 5vh;
+    font-size: 50px;
+    margin-bottom: 0;
+}
+main>h2{
+    margin: 0 0 30px 5vh;
+    font-size: 20px;
+}
+#items{
+    display: flex;
+    justify-content: space-around;
+}
+.cards{
+    height: 45vh;
+    width: 30vh;
+}
+.cards>img{
+    height: 35vh;
+}
+.cards>div{
+    margin-left: 10px;
+    color: black;
+}
+.cards p{
+    margin-top: 0;
+}
 footer{
     background-color: rgb(71 102 123);
     width: 100%;
