@@ -60,7 +60,6 @@ body{
     margin-top: 20px;
 }
 main{
-    height: 100vh;
     margin-top: 5vh;
     color: rgb(71 102 123);
 }
@@ -79,7 +78,7 @@ main>h2{
 }
 .cards{
     height: 45vh;
-    width: 30vh;
+    width: fit-content;
 }
 .cards>img{
     height: 35vh;
@@ -87,9 +86,27 @@ main>h2{
 .cards>div{
     margin-left: 10px;
     color: black;
+    display: flex;
+    justify-content: space-between;
 }
 .cards p{
     margin-top: 0;
+}
+article{
+    text-align: center;
+}
+article>h1{
+    font-size: 70px;
+    color: rgb(71 102 123);
+    margin-bottom: 10px;
+}
+#textArt{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto 10vh auto;
+    color: rgb(71 102 123);
+    
 }
 footer{
     background-color: rgb(0, 0, 0);
